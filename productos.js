@@ -32,6 +32,20 @@ const productos = {
       destacado: true,
       img: "imagenes/productos/airpod-max.jpg",
     },
+    {
+      nombre: "EarPods Apple USB-C (ORIGINAL)",
+      marca: "Apple",
+      desc: "Producto 100% original de Apple. Audífonos con cable y conector USB-C, sonido de alta definición, micrófono integrado y control de volumen y llamadas.",
+      precioPromocion: "$30.000",
+      img: "imagenes/productos/earpods-apple-usbc.jpg",
+    },
+    {
+      nombre: "EarPods Apple Lightning (ORIGINAL)",
+      marca: "Apple",
+      desc: "Producto 100% original de Apple. Audífonos con cable y conector Lightning para iPhone, sonido nítido, micrófono integrado y control en el cable.",
+      precioPromocion: "$30.000",
+      img: "imagenes/productos/earpods-apple-lightning.jpg",
+    },
   ],
   smartwatches: [
     {
