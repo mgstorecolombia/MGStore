@@ -52,9 +52,16 @@ const productos = {
       nombre: "SmartWatch Serie 11 46mm 🍎",
       marca: "Genérico",
       desc: "Smartwatch de pantalla amoled, encendido con manzanita, con monitoreo de salud, llamadas y notificaciones.",
-      precioPromocion: "$140.000",
+      precioPromocion: "$120.000",
       destacado: true,
       img: "imagenes/productos/smartwatch-s11-46mm.jpg",
+    },
+    {
+      nombre: "Apple Watch Serie 11 x Nike",
+      marca: "Genérico",
+      desc: "Diseño deportivo y elegante con pantalla de alta calidad. Cuenta con funciones inteligentes, monitoreo de actividad física, ritmo cardíaco y notificaciones.",
+      precioPromocion: "$120.000",
+      img: "imagenes/productos/apple-watch-s11-nike.jpg",
     },
     {
       nombre: "Smartwatch X10",
@@ -69,6 +76,13 @@ const productos = {
       desc: "Smartwatch, pantalla amoled, resistente al agua IP67 y batería de larga duración.",
       precioPromocion: "$150.000",
       img: "imagenes/productos/naisu.jpg",
+    },
+    {
+      nombre: "Smartwatch Serie 12",
+      marca: "Genérico",
+      desc: "Diseño moderno y accesible. Incluye 2 manillas intercambiables, funciones inteligentes, monitoreo de actividad física y notificaciones.",
+      precioPromocion: "$49.900",
+      img: "imagenes/productos/smartwatch-serie12.jpg",
     },
     {
       nombre: "Reloj HK11 Pro Max 46mm",
@@ -90,6 +104,13 @@ const productos = {
       desc: "Ideal para mujer 💁‍♀️ • Funciones inteligentes con IA • Conectividad Bluetooth • Recordatorios y agenda • Vista previa de fotografías en tiempo real • Álbum de fotos local • Aplicaciones y juegos para personalizar tu experiencia.",
       precioPromocion: "$150.000",
       img: "imagenes/productos/hk11-mini-42mm.jpg",
+    },
+    {
+      nombre: "Combo S1000 Pro Max 7+2",
+      marca: "Combo",
+      desc: "Combo completo que incluye smartwatch, audífonos inalámbricos y 7 manillas intercambiables para cambiar de estilo cuando quieras.",
+      precioPromocion: "$60.000",
+      img: "imagenes/productos/combo-s1000-promax.jpg",
     },
   ],
   parlantes: [
